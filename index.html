@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kanto — Sudrab-tashlash doskasi</title>
+<link rel="icon" type="image/svg+xml" href="kanto-icon.svg?v=2">
+<meta name="description" content="Kanto: ustun yarating, vazifalarni sudrab o'tkazing, kartalarni tahrirlang va doskalaringizni saqlang.">
+<meta name="theme-color" content="#06080d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader__in">
+    <div class="lb">
+      <div class="lc"><s></s><s></s><s></s></div>
+      <div class="lc"><s></s><s></s></div>
+      <div class="lc"><s></s></div>
+      <i class="lb__fly"></i>
+    </div>
+    <div class="loader__name">Kanto</div>
+    <div class="loader__bar"><b></b></div>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Kanto">
+    <svg viewBox="0 0 64 64" width="34" height="34"><rect width="64" height="64" rx="16" fill="#0d121c"/><rect x="11" y="13" width="12" height="30" rx="4" fill="#c6ff3d"/><rect x="26" y="13" width="12" height="38" rx="4" fill="#27e0ff"/><rect x="41" y="13" width="12" height="22" rx="4" fill="#7c5cff"/></svg>
+    <b>Kanto</b>
+  </a>
+  <nav class="links" id="links">
+    <a href="#app">Doska</a>
+    <a href="#features">Imkoniyatlar</a>
+    <a href="#how">Jarayon</a>
+    <a href="#templates">Shablonlar</a>
+    <a href="#stats">Statistika</a>
+    <a href="#faq">Savollar</a>
+  </nav>
+  <div class="nav__r">
+    <a class="pill" href="#stats" id="navStat"><i class="pill__ring" id="pillRing"></i><span id="navPct">0%</span><em>tayyor</em></a>
+    <a class="btn btn--sm" href="#app">Boshlash</a>
+    <button class="burger" id="burger" aria-label="Menyu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="story" id="story">
+  <div class="stick" id="stick">
+    <div class="bgfx"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="dots"></i></div>
+
+    <div class="world" id="world">
+      <div class="hcols" id="hcols"></div>
+      <div class="hcards" id="hcards"></div>
+      <svg class="hcur" id="hcur" viewBox="0 0 24 24" width="30" height="30"><path d="M4 2l15 9-6.5 1.6L9.6 19z" fill="#fff" stroke="#06080d" stroke-width="1.4" stroke-linejoin="round"/></svg>
+    </div>
+
+    <div class="hhead" id="hhead">
+      <span class="eyebrow hin" style="--d:.1s"><i></i>Sudrab-tashlash · Doska · Avto-saqlash</span>
+      <h1 class="hin" style="--d:.25s"><span>Tartibsiz ishlar.</span><span><em>Bitta doska.</em></span></h1>
+      <p class="hin" style="--d:.45s">Ustun yarating, vazifani sudrab o'tkazing, kartani tahrirlang. Hammasi brauzeringizda saqlanadi, ro'yxatdan o'tish shart emas.</p>
+      <div class="hbtn hin" style="--d:.6s">
+        <a class="btn" href="#app">Doskani ochish<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--ghost" href="#features">Qanday ishlaydi</a>
+      </div>
+    </div>
+
+    <div class="hcap" id="hcap">
+      <span><b>1</b>Vazifalarni ustunlarga joylashtiring</span>
+      <span><b>2</b>Sudrab keyingi bosqichga o'tkazing</span>
+      <span><b>3</b>Saqlash esa avtomatik</span>
+    </div>
+
+    <div class="cue" id="cue"><i></i><span>Pastga suring</span></div>
+
+    <div class="portal" id="portal">
+      <div class="portal__in" id="portalIn">
+        <span>Tayyor</span>
+        <h2>Endi doska<br>sizniki.</h2>
+        <p>Pastga tushing, ilova sizni kutmoqda.</p>
+        <i class="portal__arrow"></i>
+      </div>
+      <div class="portal__dark" id="portalDark"></div>
+    </div>
+  </div>
+</section>
+
+<section class="app" id="app">
+  <div class="sec__head" data-r>
+    <span class="eyebrow"><i></i>Jonli doska</span>
+    <h2>Bu <em>haqiqiy</em> ilova.<br>Sinab ko'ring.</h2>
+    <p>Kartani ushlab sudrang, ustunni tutib joyini almashtiring, kartani bosib tahrirlang. Hammasi o'zgarishlar bilan saqlanadi.</p>
+  </div>
+
+  <div class="studio" id="studio" data-bg="0" data-r>
+    <div class="tb">
+      <div class="tb__l">
+        <button class="bsel" id="bsel" aria-haspopup="true"><span class="bsel__dot"></span><b id="bname">Doska</b><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+        <button class="ib" data-a="undo" id="undoBtn" title="Orqaga (Ctrl+Z)" aria-label="Orqaga"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button>
+      </div>
+      <label class="search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" placeholder="Vazifalarni qidirish" autocomplete="off" spellcheck="false">
+        <kbd>/</kbd>
+      </label>
+      <div class="tb__r">
+        <div class="bgs" id="bgs" aria-label="Doska foni"></div>
+        <button class="btn btn--ghost btn--sm" data-a="addcol"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Ustun</button>
+        <button class="ib" data-a="export" title="Yuklab olish (JSON)" aria-label="Yuklab olish"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></button>
+        <button class="ib" data-a="import" title="Doskani yuklash (JSON)" aria-label="Yuklash"><svg viewBox="0 0 24 24"><path d="M12 20V9M7 13l5-5 5 5M5 4h14"/></svg></button>
+        <input type="file" id="importIn" accept=".json,application/json" hidden>
+      </div>
+    </div>
+    <div class="flt" id="flt"></div>
+    <div class="boardwrap" id="boardwrap"><div class="cols" id="cols"></div></div>
+    <div class="sb" id="sb">
+      <div class="sb__t"><b id="sbDone">0</b> / <span id="sbTotal">0</span> vazifa tayyor</div>
+      <div class="sb__bar"><b id="sbBar"></b></div>
+      <div class="sb__r"><span id="sbOver"></span><span id="sbSaved"><i></i>Saqlandi</span></div>
+    </div>
+    <div class="bmenu" id="bmenu"></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__t">
+    <span>Sudrab-tashlash</span><i></i><span>Ustunlar</span><i></i><span>Yorliqlar</span><i></i><span>Muhlatlar</span><i></i><span>Checklist</span><i></i><span>Qidiruv</span><i></i><span>Avto-saqlash</span><i></i><span>Orqaga qaytarish</span><i></i>
+    <span>Sudrab-tashlash</span><i></i><span>Ustunlar</span><i></i><span>Yorliqlar</span><i></i><span>Muhlatlar</span><i></i><span>Checklist</span><i></i><span>Qidiruv</span><i></i><span>Avto-saqlash</span><i></i><span>Orqaga qaytarish</span><i></i>
+  </div>
+</div>
+
+<section class="sec" id="features">
+  <div class="sec__head" data-r>
+    <span class="eyebrow"><i></i>Imkoniyatlar</span>
+    <h2>Oddiy ko'rinadi.<br><em>Ichida kuchli.</em></h2>
+    <p>Har bir kichik harakat silliq, har bir o'zgarish darhol saqlanadi.</p>
+  </div>
+  <div class="bento">
+    <article class="f f--4" data-r data-spot>
+      <div class="f__v v1"><div class="vc"><s></s><s></s></div><div class="vc"><s></s></div><div class="vc"><s></s><em></em></div></div>
+      <h3>Sudrab-tashlash</h3>
+      <p>Kartani ushlab keyingi ustunga o'tkazing. Tushadigan joy oldindan ko'rinadi, atrofdagi kartalar silliq siljiydi. Telefonda ham ishlaydi.</p>
+    </article>
+    <article class="f f--2" data-r data-spot style="--d:.1s">
+      <div class="f__v v2"><i></i><i></i><i></i><i></i></div>
+      <h3>Cheksiz ustunlar</h3>
+      <p>Xohlagancha ustun qo'shing, rang bering, nomini o'zgartiring va tartibini sudrab almashtiring.</p>
+    </article>
+    <article class="f f--2" data-r data-spot>
+      <div class="f__v v3"><b>Dizayn</b><b>Kod</b><b>Xato</b><b>Hujjat</b></div>
+      <h3>Boy kartalar</h3>
+      <p>Yorliq, muhimlik, muhlat, checklist, tavsif va mas'ul. Hammasi bir kartada.</p>
+    </article>
+    <article class="f f--2" data-r data-spot style="--d:.1s">
+      <div class="f__v v4"><span>logo</span><u></u></div>
+      <h3>Tezkor qidiruv</h3>
+      <p>Yozing, mos kartalar darhol qoladi. Yorliq va muddati o'tganlar bo'yicha filtrlang.</p>
+    </article>
+    <article class="f f--2" data-r data-spot style="--d:.2s">
+      <div class="f__v v5"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23"/><path d="M15 27l8 8 15-17"/></svg></div>
+      <h3>Avto-saqlash</h3>
+      <p>Har o'zgarish brauzerda saqlanadi. Sahifani yopib ochsangiz, hammasi joyida turadi.</p>
+    </article>
+    <article class="f f--3" data-r data-spot>
+      <div class="f__v v6"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg><kbd>Ctrl</kbd><kbd>Z</kbd></div>
+      <h3>Orqaga qaytarish</h3>
+      <p>Tasodifan o'chirib yubordingizmi? Ctrl+Z yoki toastdagi tugma bilan hammasini qaytaring.</p>
+    </article>
+    <article class="f f--3" data-r data-spot style="--d:.1s">
+      <div class="f__v v7"><i>{ }</i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg><i>.json</i></div>
+      <h3>Eksport va import</h3>
+      <p>Doskani JSON fayl qilib yuklab oling yoki boshqa qurilmaga o'tkazing. Ma'lumot faqat sizda qoladi.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec how" id="how">
+  <div class="how__l" data-r>
+    <span class="eyebrow"><i></i>Jarayon</span>
+    <h2>To'rt qadam.<br><em>Va ish ketadi.</em></h2>
+    <p>Murakkab sozlamalar yo'q. Ochasiz, yozasiz, sudraysiz.</p>
+    <a class="btn" href="#app">Hozir sinab ko'rish<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+  <div class="steps" id="steps">
+    <div class="steps__line"><b id="stepsFill"></b></div>
+    <div class="step" data-r><span>01</span><div><h3>Doska yarating</h3><p>Bo'sh doska yoki tayyor shablondan boshlang. Fon rangini o'zingizga moslang.</p></div></div>
+    <div class="step" data-r><span>02</span><div><h3>Ustunlarni sozlang</h3><p>Rejalar, jarayonda, tekshiruv, tayyor. Nomi va rangini xohlaganingizcha qo'ying.</p></div></div>
+    <div class="step" data-r><span>03</span><div><h3>Vazifalarni yozing</h3><p>Ustun pastidagi maydonga yozing va Enter bosing. Keyin kartani ochib tafsilot qo'shing.</p></div></div>
+    <div class="step" data-r><span>04</span><div><h3>Sudrab tugating</h3><p>Ish bosqichma-bosqich o'tadi. Tayyor ustunga tushgan vazifa progressni oshiradi.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="templates">
+  <div class="sec__head" data-r>
+    <span class="eyebrow"><i></i>Shablonlar</span>
+    <h2>Tayyor doskadan<br><em>boshlang.</em></h2>
+    <p>Bosing, yangi doska yaratiladi va to'g'ridan-to'g'ri ilovaga o'tasiz.</p>
+  </div>
+  <div class="tpls">
+    <article class="tpl" data-r data-tpl="sprint" data-spot>
+      <div class="tpl__v"><div><i></i><i></i><i></i></div><div><i></i><i></i></div><div><i></i></div><div><i></i><i></i></div></div>
+      <h3>Sprint</h3><p>Backlog, Sprint, Jarayonda, Tekshiruv, Tayyor.</p><span>Boshlash →</span>
+    </article>
+    <article class="tpl" data-r data-tpl="content" data-spot style="--d:.1s">
+      <div class="tpl__v"><div><i></i><i></i><i></i></div><div><i></i></div><div><i></i><i></i></div><div><i></i></div></div>
+      <h3>Kontent reja</h3><p>G'oyalar, Yozilmoqda, Dizayn, Nashr etilgan.</p><span>Boshlash →</span>
+    </article>
+    <article class="tpl" data-r data-tpl="study" data-spot style="--d:.2s">
+      <div class="tpl__v"><div><i></i><i></i><i></i><i></i></div><div><i></i><i></i></div><div><i></i></div><div><i></i></div></div>
+      <h3>O'qish rejasi</h3><p>O'qish kerak, O'qilmoqda, Takrorlash, O'zlashtirdim.</p><span>Boshlash →</span>
+    </article>
+    <article class="tpl" data-r data-tpl="launch" data-spot style="--d:.3s">
+      <div class="tpl__v"><div><i></i><i></i></div><div><i></i><i></i><i></i></div><div><i></i></div><div><i></i></div></div>
+      <h3>Mahsulot ishga tushirish</h3><p>Tadqiqot, Qurilish, Sinov, Ishga tushirish.</p><span>Boshlash →</span>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="stats">
+  <div class="sec__head" data-r>
+    <span class="eyebrow"><i></i>Jonli statistika</span>
+    <h2>Raqamlar <em>sizning</em><br>doskangizdan.</h2>
+    <p>Bu yerda ko'rinayotgan hamma narsa yuqoridagi doskadan olinadi. Kartani sudrang, raqamlar o'zgaradi.</p>
+  </div>
+  <div class="stats">
+    <div class="donut" data-r>
+      <svg viewBox="0 0 120 120"><circle class="donut__bg" cx="60" cy="60" r="50"/><circle class="donut__fg" id="donutFg" cx="60" cy="60" r="50"/></svg>
+      <div class="donut__c"><b id="donutPct">0</b><span>% tayyor</span></div>
+    </div>
+    <div class="sgrid">
+      <div class="sc" data-r><b data-n="total">0</b><span>Jami vazifa</span></div>
+      <div class="sc" data-r style="--d:.08s"><b data-n="doing">0</b><span>Jarayonda</span></div>
+      <div class="sc" data-r style="--d:.16s"><b data-n="done">0</b><span>Tayyor</span></div>
+      <div class="sc sc--warn" data-r style="--d:.24s"><b data-n="over">0</b><span>Muddati o'tgan</span></div>
+      <div class="sc" data-r style="--d:.32s"><b data-n="boards">0</b><span>Doskalar</span></div>
+      <div class="sc" data-r style="--d:.4s"><b data-n="cols">0</b><span>Ustunlar</span></div>
+    </div>
+    <div class="pri" data-r>
+      <h4>Muhimlik bo'yicha</h4>
+      <div class="pri__row"><span>Shoshilinch</span><div><b id="pr3"></b></div><em id="pn3">0</em></div>
+      <div class="pri__row"><span>Yuqori</span><div><b id="pr2"></b></div><em id="pn2">0</em></div>
+      <div class="pri__row"><span>O'rta</span><div><b id="pr1"></b></div><em id="pn1">0</em></div>
+      <div class="pri__row"><span>Past</span><div><b id="pr0"></b></div><em id="pn0">0</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="keys">
+  <div class="sec__head" data-r>
+    <span class="eyebrow"><i></i>Tezkor tugmalar</span>
+    <h2>Qo'l <em>klaviaturada</em><br>qolsin.</h2>
+  </div>
+  <div class="keys">
+    <div class="key" data-r><div><kbd>/</kbd></div><h3>Qidiruv</h3><p>Qidiruv maydoniga bir zumda o'tish.</p></div>
+    <div class="key" data-r style="--d:.1s"><div><kbd>Ctrl</kbd><kbd>Z</kbd></div><h3>Orqaga</h3><p>Oxirgi o'zgarishni qaytarish.</p></div>
+    <div class="key" data-r style="--d:.2s"><div><kbd>Enter</kbd></div><h3>Qo'shish</h3><p>Yangi vazifani tezda qo'shish.</p></div>
+    <div class="key" data-r style="--d:.3s"><div><kbd>Esc</kbd></div><h3>Yopish</h3><p>Oyna yoki sudrashni bekor qilish.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="sec__head" data-r>
+    <span class="eyebrow"><i></i>Savollar</span>
+    <h2>Ko'p so'raladigan<br><em>savollar.</em></h2>
+  </div>
+  <div class="faq" id="faqList">
+    <div class="faq__i" data-r><button class="faq__q"><span>Ma'lumotlarim qayerda saqlanadi?</span><i></i></button><div class="faq__a"><div><p>Hammasi sizning brauzeringizdagi localStorage'da saqlanadi. Serverga hech narsa yuborilmaydi. Boshqa qurilmaga o'tkazish uchun JSON eksport qiling.</p></div></div></div>
+    <div class="faq__i" data-r><button class="faq__q"><span>Telefonda sudrash ishlaydimi?</span><i></i></button><div class="faq__a"><div><p>Ha. Kartani bir lahza bosib turing, u ko'tariladi va barmog'ingiz bilan istalgan ustunga olib o'tasiz. Oddiy surish esa sahifani siljitadi.</p></div></div></div>
+    <div class="faq__i" data-r><button class="faq__q"><span>Xato qilib o'chirib yuborsam-chi?</span><i></i></button><div class="faq__a"><div><p>Ctrl+Z bosing yoki chiqqan xabardagi "Qaytarish" tugmasini bosing. Oxirgi 40 ta o'zgarish eslab qolinadi.</p></div></div></div>
+    <div class="faq__i" data-r><button class="faq__q"><span>Bir nechta doska yarata olamanmi?</span><i></i></button><div class="faq__a"><div><p>Ha. Doska nomini bosing, ro'yxatdan boshqasiga o'ting yoki yangisini yarating. Tayyor shablonlardan ham foydalanish mumkin.</p></div></div></div>
+    <div class="faq__i" data-r><button class="faq__q"><span>Kartada nimalarni saqlash mumkin?</span><i></i></button><div class="faq__a"><div><p>Sarlavha, tavsif, yorliqlar, muhimlik darajasi, muddat, mas'ul ismi va checklist. Checklist bajarilishi kartada progress sifatida ko'rinadi.</p></div></div></div>
+  </div>
+</section>
+
+<section class="cta" data-r>
+  <div class="cta__in">
+    <h2>Birinchi doskangizni<br><em>hozir yarating.</em></h2>
+    <p>Bir daqiqada boshlang, ro'yxatdan o'tish shart emas.</p>
+    <a class="btn btn--lg" href="#app">Doskani ochish<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <i class="cta__c c1"></i><i class="cta__c c2"></i><i class="cta__c c3"></i>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__brand">
+      <a class="brand" href="#top"><svg viewBox="0 0 64 64" width="36" height="36"><rect width="64" height="64" rx="16" fill="#0d121c"/><rect x="11" y="13" width="12" height="30" rx="4" fill="#c6ff3d"/><rect x="26" y="13" width="12" height="38" rx="4" fill="#27e0ff"/><rect x="41" y="13" width="12" height="22" rx="4" fill="#7c5cff"/></svg><b>Kanto</b></a>
+      <p>Vazifalarni tartibga soluvchi sudrab-tashlash doskasi.</p>
+    </div>
+    <div class="foot__c"><h4>Sahifa</h4><a href="#app">Doska</a><a href="#features">Imkoniyatlar</a><a href="#how">Jarayon</a><a href="#templates">Shablonlar</a></div>
+    <div class="foot__c"><h4>Yana</h4><a href="#stats">Statistika</a><a href="#keys">Tugmalar</a><a href="#faq">Savollar</a></div>
+    <div class="foot__c"><h4>Aloqa</h4><a href="https://t.me/aliyevone" target="_blank" rel="noopener">Telegram @aliyevone</a><a href="tel:+998954815774">+998 95 481 57 74</a></div>
+  </div>
+  <div class="foot__bot"><span>© 2026 Kanto. Barcha huquqlar himoyalangan.</span><a href="#top">Yuqoriga ↑</a></div>
+</footer>
+
+<div class="modal" id="modal"><div class="sheet" id="sheet"></div></div>
+<div class="modal" id="bmodal"><div class="sheet sheet--s" id="bsheet"></div></div>
+<div class="ctx" id="ctx"></div>
+<div class="toast" id="toast"><span id="toastT"></span><button id="toastB">Qaytarish</button></div>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>
